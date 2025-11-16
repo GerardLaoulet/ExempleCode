@@ -1,0 +1,532 @@
+/**
+ * Generates a set of style rules for the "navigation" tab UI.
+ */
+
+@include extjs-tab-panel-ui(
+    $ui: 'navigation',
+    $ui-tab-background-color: transparent,
+    $ui-tab-background-color-over: #505050,
+    $ui-tab-background-color-active: #303030,
+    $ui-tab-background-gradient: 'none',
+    $ui-tab-background-gradient-over: 'none',
+    $ui-tab-background-gradient-active: 'none',
+    $ui-tab-color: #acacac,
+    $ui-tab-color-over: #c4c4c4,
+    $ui-tab-color-active: #fff,
+    $ui-tab-glyph-color: #acacac,
+    $ui-tab-glyph-color-over: #c4c4c4,
+    $ui-tab-glyph-color-active: #fff,
+    $ui-tab-glyph-opacity: 1,
+    $ui-tab-border-radius: 0,
+    $ui-tab-border-width: 0,
+    $ui-tab-inner-border-width: 0,
+    $ui-tab-padding: 24px,
+    $ui-tab-margin: 0,
+    $ui-tab-font-size: 15px,
+    $ui-tab-font-size-over: 15px,
+    $ui-tab-font-size-active: 15px,
+    $ui-tab-line-height: 19px,
+    $ui-tab-font-weight: bold,
+    $ui-tab-font-weight-over: bold,
+    $ui-tab-font-weight-active: bold,
+    $ui-tab-icon-width: 24px,
+    $ui-tab-icon-height: 24px,
+    $ui-tab-icon-spacing: 5px,
+    $ui-bar-background-color: #404040,
+    $ui-bar-background-gradient: 'none',
+    $ui-bar-padding: 0,
+    $ui-strip-height: 0
+);
+
+/**
+ * Generates a set of style rules for the "navigation" panel UI.
+ */
+@include extjs-panel-ui(
+    $ui: 'navigation',
+    $ui-header-color: #fff,
+    $ui-header-glyph-color: #fff,
+    $ui-header-glyph-opacity: 1,
+    $ui-header-font-size: 20px,
+    $ui-header-line-height: 24px,
+    $ui-header-font-weight: bold,
+    $ui-header-icon-height: 24px,
+    $ui-header-icon-width: 24px,
+    $ui-header-icon-spacing: 15px,
+    $ui-header-background-color: $base-color,
+    $ui-header-padding: 0,
+    $ui-header-text-margin: 36px,
+    $ui-header-noborder-adjust: false
+);
+
+.x-title-icon-navigation {
+    font-family: 'Font Awesome 5 Free';
+    color: #fff;
+    font-size: 24px;
+    line-height: 24px;
+}
+
+.x-tab-icon-el-navigation {
+    font-family: 'Font Awesome 5 Free';
+    color: #acacac;
+
+    .x-tab-over & {
+        color: #c4c4c4;
+    }
+
+    .x-tab-active & {
+        color: #fff;
+    }
+}
+
+.x-panel-header-title-navigation > .x-title-text-navigation:after {
+    top: 30px;
+    right: -24px;
+}
+
+
+.font-form-profil {
+    background: white;
+    border-radius: 30px;
+    font-size: 16px;
+    text-align: center;
+}
+.loginForm {
+    border-radius: 20px;
+    border-style: solid;
+    border-width: 8px;
+    font-size: 16px;
+    font-family: Tahoma;
+}
+.styled-textfield .x-form-trigger-wrap {
+    border-radius: 7px;
+}
+.styled-textfield .x-form-text {
+    font-size: 20px !important;
+    font-family: Tahoma;
+    color: #4472f8;
+    border-radius: 20px;
+    text-align: center;
+}
+.styled-textfield .x-form-text-wrap {
+    border-radius: 7px;
+}
+
+.styled-textfieldbis .x-form-trigger-wrap {
+    border-radius: 3px;
+    border: solid 2px #c4c4c4 !important;
+}
+.styled-textfieldbis .x-form-text {
+    font-size: 16px !important;
+    font-family: Tahoma;
+    border-radius: 30px;
+    text-align: left;
+}
+.styled-textfieldbis .x-form-text-wrap {
+    border-radius: 3px;
+}
+.profil-textfield .x-form-trigger-wrap {
+    background-color: white;
+    form-text-field-color: #5b3c11;
+    border-radius: 7px;
+}
+.profil-textfield .x-form-text {
+    font-size: 16px !important;
+    font-family: Tahoma;
+    text-align: left;
+    font-weight: bold;
+}
+.login-textfield .x-form-trigger-wrap {
+    border-radius: 7px;
+}
+.login-textfield .x-form-text {
+    font-size: 16px !important;
+    font-family: Tahoma;
+    border-radius: 20px;
+    text-align: center;
+}
+.login-textfield .x-form-text-wrap {
+    border-radius: 7px;
+}
+.profil-textfield .x-form-text-wrap {
+    border-radius: 7px;
+}
+.styled-checkboxfield {
+    font-size: 16px !important;
+    font-weight: bold;
+    font-family: Tahoma;
+}
+.x-btn-login {
+    border-radius: 7px;
+    background-color: #4372f8;
+    box-shadow: 3px 5px #212867;
+    border: solid 1px #4372f8 !important;
+}
+.x-btn-login .x-btn-inner {
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    padding: 0 0px;
+}
+.x-btn-quitter {
+    border-radius: 7px;
+    background-color: #d8d8d8;
+    box-shadow: 3px 5px #212867;
+    border: solid 1px #d8d8d8 !important;
+}
+.x-btn-quitter .x-btn-inner {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    padding: 0 0px;
+}
+.x-buttonProfil {
+    border-radius: 7px;
+    background-color: #4372f8;
+}
+.x-buttonProfil .x-btn-inner {
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    padding: 0 0px;
+}
+.x-button-inscription {
+    border-radius: 7px;
+    background-color: #5b3c11;
+    box-shadow: 3px 5px #212867;
+    border: solid 0px #5b3c11 !important;
+}
+.x-btn-inscription {
+    border-radius: 7px;
+    background-color: #fff;
+    box-shadow: 3px 5px #4372f8;
+    border: solid 1px #4372f8 !important;
+}
+.x-btn-inscription .x-btn-inner {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    padding: 0 0px;
+}
+.x-button-type-inscription {
+    border-radius: 7px;
+    background-color: #5b3c11;
+    border: solid 1px #5b3c11 !important;
+}
+.x-button-type-inscription-active {
+    border-radius: 7px;
+    background-color: #5b3c11;
+    box-shadow: 3px 5px #212867;
+    border: solid 0px #5b3c11 !important;
+}
+.x-button-type-inscription-active .x-btn-inner {
+    font-size: 16px;
+    font-weight: bold;
+    color: #4372f8;
+    padding: 0 0px;
+}
+.x-button-menu-desactive {
+    border: solid 0px #fff !important;
+    border-radius: 0px;
+    background-color: #fff !important;
+    box-shadow: 0px 0px #fff !important;
+    border: solid 0px #nannannan#fff !important;
+}
+.x-button-menu-desactive .x-btn-inner {
+    font-size: 14px;
+    color: #4372f8;
+    font-weight: bold;
+}
+.x-focus-menu {
+    background: #fff !important;
+    border: solid 1px #fff !important;
+    background-image: none !important;
+}
+.x-button-type-inscription .x-btn-inner {
+    font-size: 16px;
+    font-weight: bold;
+    color: #4372f8;
+    padding: 0 0px;
+}
+.x-button-inscription .x-btn-inner {
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    padding: 0 0px;
+}
+.x-btn-pressed.numpad-btn {
+    background: #005151;
+    border-radius: 7px;
+    background-color: #005151 !important;
+    border: solid 1px #005151 !important;
+    background-image: none !important;
+}
+.x-button-menu {
+    background: #fff !important;
+    border: solid 1px #fff !important;
+    background-image: none !important;
+}
+.x-button-menu .x-btn-inner {
+    font-size: 14px;
+    color: #4372f8;
+    font-weight: bold;
+}
+.x-button-inbox {
+    background: #fff !important;
+    border: solid 1px #fff !important;
+    background-image: none !important;
+}
+.x-button-inbox .x-btn-inner {
+    font-size: 16px;
+    color: #a4a4a4;
+    font-weight: bold;
+}
+.x-button-menu-active {
+    border-radius: 7px;
+    background-color: #fff;
+    box-shadow: 0px 5px #5b3c11;
+    border: solid 0px #5b3c11 !important;
+}
+.x-button-menu-active .x-btn-inner {
+    font-size: 14px;
+    color: #4372f8;
+    font-weight: bold;
+}
+.x-button-inbox-active {
+    border-radius: 7px;
+    background-color: #fff;
+    box-shadow: 0px 5px #a4a4a4;
+    border: solid 0px #a4a4a4 !important;
+}
+.x-button-inbox-active .x-btn-inner {
+    font-size: 16px;
+    color: #a4a4a4;
+    font-weight: bold;
+}
+.x-button-menu-client-active {
+    border-radius: 7px;
+    background-color: #fff;
+    box-shadow: 0px 5px #5b3c11;
+    border: solid 0px #5b3c11 !important;
+}
+.x-button-menu-client-active .x-btn-inner {
+    font-size: 14px;
+    color: #4372f8;
+    font-weight: bold;
+}
+.x-button-menu-client {
+    background: #fff !important;
+    border: solid 1px #fff !important;
+    background-image: none !important;
+}
+.x-button-menu-client .x-btn-inner {
+    font-size: 14px;
+    color: #4372f8;
+    font-weight: bold;
+}
+.x-button-bas-page {
+    background: #fff !important;
+    border-radius: 7px;
+    border: solid 1px #fff !important;
+    background-image: none !important;
+}
+.x-button-bas-page .x-btn-inner {
+    font-size: 16px;
+    color: #5b3c11;
+    font-weight: bold;
+}
+.x-button-basecolorbis {
+    background: #fff !important;
+    border-radius: 7px;
+    border: solid 1px #5b3c11 !important;
+    background-image: none !important;
+}
+
+.x-button-basecolorbis .x-btn-inner {
+    font-size: 16px;
+    color: #686f8c;
+    font-weight: bold;
+}
+
+.x-button-basecolorbis2 {
+    background: #fff !important;
+    border-radius: 7px;
+    border: solid 1px #fff !important;
+    background-image: none !important;
+}
+
+.x-button-basecolorbis2 .x-btn-inner {
+    font-size: 16px;
+    color: #686f8c;
+    font-weight: bold;
+}
+.x-button-basewarning {
+    background: #fff !important;
+    border-radius: 7px;
+    border: solid 1px #fff !important;
+    background-image: none !important;
+}
+.x-button-basewarning .x-btn-inner {
+    font-size: 16px;
+    color: #9d3e0c;
+    font-weight: bold;
+}
+.x-button-reservation {
+    background: #fff !important;
+    border-radius: 7px;
+    border: solid 1px #fff !important;
+    background-image: none !important;
+}
+.x-button-reservation .x-btn-inner {
+    font-size: 16px;
+    color: #686f8c;
+    font-weight: bold;
+}
+.basecolor {
+    color: #17657d;
+}
+.basecolorbis {
+    color: #686f8c;
+}
+.basecolorwarning {
+    color: #9d3e0c;
+}
+.customEmptyCls {
+    color: #4372f8;
+}
+.basecolor-bis {
+    color: #5b3c11;
+}
+.basecolor-white {
+    color: white;
+}
+.bn-gray-column-button {
+    background: transparent !important;
+    border-radius: 7px;
+    border: solid 1px transparent !important;
+    color: #5a5e6b;
+}
+.bn-gray-column-button-bis {
+    background: #5a5e6b !important;
+    border-radius: 7px;
+    border: solid 1px transparent !important;
+    color: #17657d;
+}
+.bn-red-column-button-bis {
+    background: #5b3c11 !important;
+    border-radius: 7px;
+    border: solid 1px transparent !important;
+    color: #17657d;
+}
+.loginContainer {
+    background: linear-gradient(-30deg, #4372f8, #5b3c11);
+    border-radius: 10px;
+}
+.fondContainerBlanc {
+    background: white;
+}
+.fondblanc .x-form-field {
+    background-color: white;
+}
+.fondForm {
+    background: linear-gradient(-30deg, #4372f8, #5b3c11);
+}
+.fondprincipal {
+    background: #bbd2e1;
+    border-radius: 20px;
+}
+.fondprofil {
+    background: white;
+    border-radius: 20px;
+}
+.formfond {
+    background: linear-gradient(-70deg, #fff, #488ac7);
+}
+
+.formfondinverse {
+    background: linear-gradient(-70deg, #488ac7, #fff);
+}
+
+.formfondbis {
+    background: linear-gradient(0deg, #686f8c, #fff);
+}
+.formfondTransparent {
+    background-color: transparent !important;
+}
+.fondFormInverse {
+    background: linear-gradient(-30deg, #5b3c11, #4372f8);
+}
+.formbnavette .x-form-text {
+    font-size: 16px !important;
+    font-family: Tahoma;
+    border-radius: 20px;
+    border: 5;
+    text-align: center;
+}
+.deconnexion-bouton {
+    background: #88421d;
+    border-radius: 7px;
+    color: red;
+}
+.changement-pointer {
+    cursor: pointer;
+}
+.fontvert {
+    background: green;
+}
+.fontgris {
+    background: #d8d8d8;
+}
+.colorgrisfonce {
+    color: #a4a4a4;
+}
+.colorblancprifle {
+    color: white;
+    font-size: 16px !important;
+}
+.fontblue {
+    background: blue;
+}
+.fontblanc {
+    background: white;
+}
+.fonttransparent {
+    background-color: transparent !important;
+}
+.headprincipal {
+    background: #ffff0f;
+}
+.combo {
+    color: white !important;
+    width: 180;
+    height: 25;
+}
+.fontCalendrier_gris {
+    background: #d8d8d8;
+    border-radius: 3px;
+}
+.fontCalendrier_free {
+    background: #5b3c11;
+    border-radius: 3px;
+}
+.fontCalendrier_null {
+    background: white;
+    border-radius: 3px;
+}
+.fontCalendrier_occupe {
+    background: red;
+    border-radius: 3px;
+}
+.imagepreview {
+    border-radius: 70px;
+}
+.imagedrapeau {
+    border-radius: 20px;
+}
+.infoprofil {
+    background-color: transparent !important;
+}
+.infoprofil .x-form-text {
+    font-size: 12px !important;
+    font-family: Tahoma;
+    text-align: left;
+}
